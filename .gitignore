@@ -1,0 +1,7 @@
+# Kept out of the repository: the access token, the server's Python environment,
+# the built site (it goes to the gh-pages branch instead) and logs
+github_token.txt
+venv/
+site/
+*.log
+__pycache__/
